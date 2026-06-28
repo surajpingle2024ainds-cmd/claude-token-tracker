@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      width: 210px;
+      background: #18182a;
+      color: #dcdcf0;
+      font-family: ui-sans-serif, system-ui, sans-serif;
+      font-size: 12px;
+      padding: 14px;
+    }
+    h2 { font-size: 13px; color: #a78bfa; margin-bottom: 12px; }
+    .row {
+      display: flex; justify-content: space-between;
+      padding: 5px 0; border-bottom: 1px solid #26264a;
+    }
+    .lbl { color: #5c5c8a; }
+    .val { font-weight: 700; color: #e2e2f8; }
+    .bar { height: 8px; background: #26264a; border-radius: 99px; overflow: hidden; margin: 10px 0 4px; }
+    .fill { height: 100%; border-radius: 99px; background: linear-gradient(90deg,#7c3aed,#a78bfa); }
+    .note { margin-top: 10px; font-size: 10px; color: #3a3a5c; text-align: center; font-style: italic; }
+    .btn {
+      margin-top: 10px; width: 100%; padding: 8px;
+      background: #7c3aed; color: #fff; border: none;
+      border-radius: 8px; cursor: pointer; font-size: 11px; font-weight: 600;
+    }
+    .btn:hover { background: #6d28d9; }
+  </style>
+</head>
+<body>
+  <h2>⬡ Claude Token Tracker</h2>
+  <div class="bar"><div class="fill" id="fill" style="width:0%"></div></div>
+  <div class="row" style="border-top:1px solid #26264a;">
+    <span class="lbl">Usage</span><span class="val" id="pct">0%</span>
+  </div>
+  <div class="row"><span class="lbl">Tokens Used</span><span class="val" id="used">—</span></div>
+  <div class="row"><span class="lbl">Remaining</span><span class="val" id="rem">—</span></div>
+  <div class="row"><span class="lbl">Plan</span><span class="val" id="plan">—</span></div>
+  <p class="note">Opens and tracks automatically on claude.ai</p>
+  <button class="btn" id="go">Open Claude.ai ↗</button>
+  <script src="popup.js"></script>
+</body>
+</html>
